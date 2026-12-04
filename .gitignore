@@ -1,0 +1,5 @@
+node_modules/
+flutter_app/build/
+serviceAccountKey.json
+**/serviceAccountKey.json
+.env

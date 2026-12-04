@@ -1,0 +1,49 @@
+body { margin: 0; font-family: 'Segoe UI', Arial, sans-serif; background: #f1f5f9; color: #0f172a; }
+.center { display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 15px; }
+.container { max-width: 500px; margin: 0 auto; padding: 20px; }
+.card { background: white; padding: 28px 24px; border-radius: 20px; box-shadow: 0 8px 25px rgba(0,0,0,0.08); width: 100%; max-width: 400px; }
+.top-logo { width: 50px; height: 50px; background: #2563eb; color: white; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin: 0 auto 10px; }
+.logo { text-align: center; margin: 5px 0; font-size: 22px; }
+.subtitle { text-align: center; color: #64748b; margin: 0 0 20px; font-size: 14px; }
+.label { font-size: 13px; font-weight: 600; margin: 10px 0 5px; text-align: left; }
+.input { width: 100%; padding: 12px; border: 1px solid #e2e8f0; border-radius: 10px; font-size: 14px; box-sizing: border-box; outline: none; background: #f8fafc; }
+.input:focus { border-color: #2563eb; background: white; }
+.btn { width: 100%; background: #2563eb; color: white; border: none; padding: 13px; border-radius: 12px; font-size: 15px; font-weight: bold; cursor: pointer; margin-top: 15px; }
+.small { text-align: center; font-size: 13px; color: #64748b; }
+.dashboard { max-width: 500px; margin: 0 auto; padding: 15px; padding-bottom: 80px; }
+.dash-header { display: flex; justify-content: space-between; align-items: center; }
+.dash-header h2 { margin: 0; font-size: 19px; }
+.dash-header p { margin: 2px 0; color: #64748b; font-size: 13px; }
+.avatar { width: 42px; height: 42px; background: #2563eb; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; }
+.search-box { background: white; padding: 12px; border-radius: 12px; margin: 15px 0; color: #94a3b8; font-size: 14px; }
+.avail-card { background: #2563eb; color: white; padding: 18px; border-radius: 16px; display: flex; justify-content: space-between; align-items: center; }
+.avail-card h3 { margin: 0; font-size: 15px; }
+.avail-card p { margin: 3px 0; font-size: 12px; opacity: 0.9; }
+.avail-num { text-align: right; }
+.avail-num b { font-size: 22px; display: block; }
+.avail-num span { font-size: 11px; }
+.sec-title { font-size: 16px; margin: 20px 0 2px; }
+.sec-sub { font-size: 12px; color: #64748b; margin: 0 0 10px; }
+.slot-box-2 { display: flex; gap: 12px; }
+.slot-card { flex: 1; background: white; padding: 18px 10px; border-radius: 16px; text-align: center; cursor: pointer; border: 2px solid #e2e8f0; }
+.slot-card.green { border-color: #bbf7d0; background: #f0fdf4; }
+.slot-card.red { border-color: #fecaca; background: #fef2f2; }
+.car-icon { font-size: 26px; }
+.slot-card h2 { margin: 5px 0 2px; }
+.slot-card span { font-size: 12px; font-weight: bold; color: #16a34a; }
+.slot-card.red span { color: #dc2626; }
+.slot-card p { font-size: 12px; color: #64748b; margin: 5px 0 0; }
+.legend { display: flex; gap: 15px; justify-content: center; margin: 12px 0; font-size: 12px; color: #64748b; }
+.dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; margin-right: 4px; }
+.green-dot { background: #22c55e; } .red-dot { background: #ef4444; } .blue-dot { background: #2563eb; }
+.nav-map { background: white; border-radius: 16px; padding: 16px; text-align: center; }
+.nav-box { background: #eff6ff; padding: 12px; border-radius: 12px; font-weight: bold; }
+.nav-slots { display: flex; gap: 10px; justify-content: center; margin: 12px 0; }
+.nav-slot { width: 60px; height: 40px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-weight: bold; }
+.nav-slot.green { background: #dcfce7; color: #16a34a; } .nav-slot.red { background: #fee2e2; color: #dc2626; }
+.bottom-nav { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 500px; background: white; display: flex; justify-content: space-around; padding: 12px 0; border-top: 1px solid #e2e8f0; font-size: 13px; cursor: pointer; }
+.bottom-nav .active { color: #2563eb; font-weight: bold; }
+.back { background: white; border: 1px solid #e2e8f0; padding: 8px 15px; border-radius: 20px; cursor: pointer; margin-bottom: 12px; }
+.book-card { max-width: 500px; }
+.receipt-box { background: #f8fafc; padding: 15px; border-radius: 12px; text-align: left; font-size: 14px; }
+.success { color: #16a34a; text-align: center; }

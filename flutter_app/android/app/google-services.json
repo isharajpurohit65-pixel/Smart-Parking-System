@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "263322348639",
+    "firebase_url": "https://smart-parking-bdc1a-default-rtdb.firebaseio.com",
+    "project_id": "smart-parking-bdc1a",
+    "storage_bucket": "smart-parking-bdc1a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:263322348639:android:8b42b80172d78eb811ffea",
+        "android_client_info": {
+          "package_name": "com.example.flutter_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC267ewlpZyEoWity3q8JrDItqymdBVE7I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
